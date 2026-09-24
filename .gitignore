@@ -1,0 +1,4 @@
+imdb/
+stars.db
+.venv/
+__pycache__/
